@@ -1,4 +1,4 @@
-#NimbusTech Service Desk Analytics
+# NimbusTech Service Desk Analytics
 <p align="center">
   <img src="images/identidade_nimbustech.png" alt="Identidade NimbusTech" width="800"/>
 </p>
@@ -20,7 +20,7 @@ Transformar dados brutos de atendimento em indicadores acionáveis para gestão,
 
 ### Capa
 Capa interativa que permite navegação entre as páginas.
-![Capa do Dashboard](images/capa_dashboard.jpg)
+![Capa do Dashboard](images/capa_dashboard.png)
 
 ### 1. Visão Geral
 KPIs consolidados de volume de tickets, status, TMA/TME/TME Fila, % de SLA e tendências por tipo de atendimento.
@@ -39,7 +39,8 @@ Aba oculta na páginação, disponível ao clicar no botão "Ver detalhes" dispo
 ![Atendimentos Detalhados](images/detalhamento.png)
 
 ## Acesse o Dashboard Interativo
-[Clique aqui para visualizar o dashboard no Power BI]([https://app.powerbi.com/view?r=eyJrIjoiMWQ1MDNkN2EtOGVjOC00YmNlLTkxMmYtNTAzNmUxMjM4NjYwIiwidCI6IjE4MzRiYzA1LWU2ZDYtNDcwYy1hMmE1LWNjN2M5NjQ2ZDFkNCJ9])
+[Clique aqui para visualizar o dashboard no Power BI](https://app.powerbi.com/view?r=eyJrIjoiMWQ1MDNkN2EtOGVjOC00YmNlLTkxMmYtNTAzNmUxMjM4NjYwIiwidCI6IjE4MzRiYzA1LWU2ZDYtNDcwYy1hMmE1LWNjN2M5NjQ2ZDFkNCJ9)
+
 
 ## Ferramentas e Técnicas Utilizadas
 - **Power BI Desktop** (Modelagem Star Schema, Navegação de Páginas e Drill-through)
