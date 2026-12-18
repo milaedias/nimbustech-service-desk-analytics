@@ -49,6 +49,6 @@ Aba oculta na páginação, disponível ao clicar no botão "Ver detalhes" dispo
 - **Python (Pandas / OpenPyXL)** (Geração estruturada da base de monitoria e validações)
 
 ## Medidas DAX (`_MEDIDAS`)
-
+[Ver dicionário completo de medidas DAX](MEDIDAS_DAX.md)
 
 
